@@ -1,0 +1,63 @@
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+  src: url("../fonts/5382388b-gyBhhwUxId8gMGYQMKR3pzfaWI_RnOIImpnf.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url("../fonts/a7a469b3-gyBhhwUxId8gMGYQMKR3pzfaWI_RHOMImpnf.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("../fonts/ecfe7a62-gyBhhwUxId8gMGYQMKR3pzfaWI_RwuMImpnf.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/cc06dd05-gyBhhwUxId8gMGYQMKR3pzfaWI_RnOMImpnf.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts/cd109f71-gyBhhwUxId8gMGYQMKR3pzfaWI_RruMImpnf.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../fonts/c1f39921-gyBhhwUxId8gMGYQMKR3pzfaWI_RQuQImpnf.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/3f86828b-gyBhhwUxId8gMGYQMKR3pzfaWI_Re-QImpnf.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("../fonts/1a61ef11-gyBhhwUxId8gMGYQMKR3pzfaWI_RHOQImpnf.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url("../fonts/02e36669-gyBhhwUxId8gMGYQMKR3pzfaWI_RNeQImpnf.ttf") format('truetype');
+}

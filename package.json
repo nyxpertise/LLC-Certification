@@ -1,0 +1,14 @@
+{
+  "name": "llc-certification-html",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reproduction HTML/CSS locale du site LLC Certification",
+  "scripts": {
+    "start": "node server.mjs",
+    "sync": "node scripts/sync-reference.mjs",
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  }
+}

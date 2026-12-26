@@ -1,0 +1,35 @@
+/* Small local interaction additions; original page styles are preserved. */
+.local-form-status {
+  padding: 14px 18px;
+  border: 1px solid currentColor;
+  border-radius: 3px;
+  font: 400 14px/1.6 "Open Sans", sans-serif;
+  color: inherit;
+}
+
+.local-contact-notice {
+  position: absolute;
+  right: 0;
+  bottom: 70px;
+  width: min(280px, calc(100vw - 40px));
+  padding: 16px;
+  background: #fff;
+  color: #333;
+  border-radius: 5px;
+  box-shadow: 0 3px 18px #0002;
+  font: 400 14px/1.5 "Open Sans", sans-serif;
+}
+
+.siteleads-button:focus-visible,
+.siteleads-channel:focus-visible {
+  outline: 3px solid #2363eb;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
